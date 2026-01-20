@@ -4,7 +4,7 @@ A learning project covering **VS Code fundamentals, Git local workflow, and HTML
 
 ---
 
-## 📦 VS Code Extensions Used
+## VS Code Extensions Used
 
 - **Prettier** (`esbenp.prettier-vscode`)  
   Ensures consistent code formatting across the project.
@@ -17,7 +17,7 @@ A learning project covering **VS Code fundamentals, Git local workflow, and HTML
 
 ---
 
-## 📝 Commit Convention
+## Commit Convention
 
 This project follows **Conventional Commits**.
 
@@ -32,7 +32,7 @@ This project follows **Conventional Commits**.
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 1. Clone this repository
 2. Open the project in **VS Code**
@@ -41,12 +41,20 @@ This project follows **Conventional Commits**.
 
 ---
 
-## 🧱 Project Structure
+## Project Structure
 
+web-playground/
+├── .vscode/
+│ └── settings.json
+├── screenshots/
+│ └── validator-result.png
+├── .gitignore
+├── index.html
+└── README.md
 
 ---
 
-## 🌐 HTML Semantic Structure
+##  HTML Semantic Structure
 
 The `index.html` file is built using **semantic HTML elements**, including:
 
@@ -61,15 +69,15 @@ This improves **accessibility, readability, and SEO**.
 
 ---
 
-## ✅ Validation
+## Validation
 
 The HTML file has been validated using the **W3C HTML Validator**.
 
 Validation proof is available here:
-
+- screenshots/validator-result.png
 ---
 
-## 📚 Resources
+## Resources
 
 - VS Code Documentation  
 - Git Documentation  
