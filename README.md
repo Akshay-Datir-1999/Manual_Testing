@@ -22,7 +22,7 @@ A learning project covering **VS Code fundamentals, Git local workflow, and HTML
 This project follows **Conventional Commits**.
 
 ### Format
-
+<type>: <description>
 ### Types
 - `feat` – New feature
 - `fix` – Bug fix
